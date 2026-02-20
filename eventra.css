@@ -1,0 +1,71 @@
+
+body{
+background:black;
+font-family:Inter;
+color:white;
+overflow-x:hidden;
+}
+
+/* animated gradient */
+
+.gradient-bg{
+background: linear-gradient(270deg,#00ffa3,#dc1fff,#00ffa3);
+background-size:600% 600%;
+animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+/* glow */
+
+.glow{
+box-shadow:
+0 0 10px #dc1fff,
+0 0 20px #dc1fff,
+0 0 40px #dc1fff;
+}
+
+/* floating */
+
+.float{
+animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0px)}
+50%{transform:translateY(-20px)}
+}
+
+/* fade */
+
+.fade-in{
+opacity:0;
+transform:translateY(30px);
+transition:1s;
+}
+
+.fade-in.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* pages */
+
+.page{
+display:none;
+}
+
+.active{
+display:block;
+}
+
+/* card hover */
+
+.card:hover{
+transform:scale(1.05);
+transition:0.3s;
+}

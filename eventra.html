@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eventra</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./eventra.css">
+
+
+
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="fixed w-full top-0 bg-black/70 backdrop-blur-xl z-50">
+
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+<div onclick="showPage('home')" class="cursor-pointer text-2xl font-bold gradient-bg bg-clip-text text-transparent">
+Eventra
+</div>
+
+<div class="hidden md:flex space-x-8">
+
+<button onclick="showPage('home')" class="hover:text-purple-400">
+Home
+</button>
+
+<button onclick="showPage('events')" class="hover:text-purple-400">
+Events
+</button>
+
+</div>
+
+<button onclick="showPage('events')" class="gradient-bg px-6 py-2 rounded-lg glow">
+Explore
+</button>
+
+</div>
+
+</nav>
+
+<div class="h-24"></div>
+
+
+<!-- HOME PAGE -->
+
+<div id="home" class="page active">
+
+<!-- HERO -->
+
+<section class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 items-center">
+
+<div class="fade-in">
+
+<h1 class="text-6xl font-extrabold leading-tight">
+Connecting People.<br>
+Creating Experiences.<br>
+Empowering Communities
+</h1>
+
+<p class="mt-6 text-gray-400 text-lg">
+Every event is an opportunity to connect, learn, and belong.
+</p>
+
+<button onclick="showPage('events')"
+class="mt-8 gradient-bg px-8 py-4 rounded-xl glow hover:scale-110 transition">
+
+Explore Events
+
+</button>
+
+</div>
+
+
+<div class="fade-in">
+
+<div class="gradient-bg p-1 rounded-xl float">
+
+<div class="bg-black p-10 rounded-xl">
+
+<h2 class="text-3xl font-bold">
+50,000+
+</h2>
+
+<p class="text-gray-400">
+Events Hosted Across India
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section class="max-w-7xl mx-auto px-6 py-24">
+
+<h2 class="text-4xl font-bold mb-16 text-center fade-in">
+Why Eventra?
+</h2>
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<div class="fade-in bg-gradient-to-br from-purple-900 to-black p-8 rounded-xl glow">
+
+<h3 class="text-xl font-bold">
+Effortless Event Creation
+</h3>
+
+<p class="text-gray-400 mt-4">
+Host and manage events with ease
+</p>
+
+</div>
+
+<div class="fade-in bg-gradient-to-br from-green-900 to-black p-8 rounded-xl glow">
+
+<h3 class="text-xl font-bold">
+Real Time Discovery
+</h3>
+
+<p class="text-gray-400 mt-4">
+Stay updated with events near you
+</p>
+
+</div>
+
+<div class="fade-in bg-gradient-to-br from-blue-900 to-black p-8 rounded-xl glow">
+
+<h3 class="text-xl font-bold">
+Smart Recommendations
+</h3>
+
+<p class="text-gray-400 mt-4">
+Personalized suggestions powered by AI
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+
+<!-- EVENTS PAGE -->
+
+<div id="events" class="page bg-gray-100 text-black min-h-screen">
+
+<div class="max-w-7xl mx-auto px-6 py-24">
+
+<h1 class="text-4xl font-bold mb-10 text-purple-700">
+Top Events in India
+</h1>
+
+<input
+type="text"
+placeholder="Search events..."
+class="border rounded-lg px-4 py-2 w-full mb-10"
+/>
+
+
+<div class="grid md:grid-cols-4 gap-6">
+
+
+<div class="bg-white rounded-xl shadow card cursor-pointer">
+
+<img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a"
+class="rounded-t-xl h-48 w-full object-cover">
+
+<div class="p-4">
+
+<h2 class="font-bold">
+Bruno Mars Concert
+</h2>
+
+<p class="text-purple-600">
+Apr 14 · 7:00 PM
+</p>
+
+<p class="text-gray-500">
+Mumbai Stadium
+</p>
+
+</div>
+
+</div>
+
+
+<div class="bg-white rounded-xl shadow card cursor-pointer">
+
+<img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3"
+class="rounded-t-xl h-48 w-full object-cover">
+
+<div class="p-4">
+
+<h2 class="font-bold">
+Arijit Singh Live
+</h2>
+
+<p class="text-purple-600">
+May 2 · 6:00 PM
+</p>
+
+<p class="text-gray-500">
+Delhi Arena
+</p>
+
+</div>
+
+</div>
+
+
+<div class="bg-white rounded-xl shadow card cursor-pointer">
+
+<img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b"
+class="rounded-t-xl h-48 w-full object-cover">
+
+<div class="p-4">
+
+<h2 class="font-bold">
+Football Finals
+</h2>
+
+<p class="text-purple-600">
+Jun 13 · 6:00 PM
+</p>
+
+<p class="text-gray-500">
+National Stadium
+</p>
+
+</div>
+
+</div>
+
+
+<div class="bg-white rounded-xl shadow card cursor-pointer">
+
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30"
+class="rounded-t-xl h-48 w-full object-cover">
+
+<div class="p-4">
+
+<h2 class="font-bold">
+Tech Conference 2026
+</h2>
+
+<p class="text-purple-600">
+Aug 20 · 10:00 AM
+</p>
+
+<p class="text-gray-500">
+Bangalore Tech Park
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<div class="text-center mt-16">
+
+<button onclick="showPage('home')"
+class="bg-purple-600 text-white px-8 py-3 rounded-lg">
+
+← Back to Home
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer class="border-t border-gray-800 py-16 text-center">
+
+<h3 class="gradient-bg bg-clip-text text-transparent text-2xl font-bold">
+Eventra
+</h3>
+
+<p class="text-gray-500 mt-4">
+© 2026 Eventra
+</p>
+
+</footer>
+
+
+
+<!-- AI BUTTON -->
+
+<button onclick="aiClick()"
+class="fixed bottom-8 right-8 gradient-bg px-6 py-3 rounded-full glow hover:scale-110 transition">
+
+Ask AI
+
+</button>
+
+
+
+<script>
+
+/* page navigation */
+
+function showPage(pageId){
+
+document.querySelectorAll(".page").forEach(page=>{
+page.classList.remove("active")
+})
+
+document.getElementById(pageId).classList.add("active")
+
+window.scrollTo(0,0)
+
+}
+
+
+/* fade animation */
+
+const observer = new IntersectionObserver(entries => {
+
+entries.forEach(entry => {
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show")
+
+}
+
+})
+
+})
+
+document.querySelectorAll(".fade-in").forEach(el=>{
+observer.observe(el)
+})
+
+
+/* AI button */
+
+function aiClick(){
+
+alert("Eventra AI assistant coming soon 🤖")
+
+}
+
+</script> 
+
+</body>
+</html>
